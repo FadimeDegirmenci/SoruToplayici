@@ -295,7 +295,7 @@ def ipip_topla():
 
     kayitlar = []
     for satir in BeautifulSoup(html, "html.parser").find_all("tr"):
-        hucreler = [temizle(h.get_text(" ")) for h in satir.find_all("td")]
+        hucreler = [temizle(h.get_text(" ")) for h in satir.find_all(["th", "td"])]
         # Madde satırları: 1. sütun kod (H1131), 2. sütun metin
         if len(hucreler) >= 2 and re.match(r"[A-Za-z]+\d+", hucreler[0]) and hucreler[1]:
             kayitlar.append(kayit_olustur(
