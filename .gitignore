@@ -1,0 +1,9 @@
+# PyCharm ayarları
+.idea/
+
+# Sanal ortam
+.venv/
+
+# Toplanan sorular
+*.xlsx
+sosyal_medya.txt
